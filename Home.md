@@ -6,7 +6,9 @@
 
 # Create Angular app:
 1. ng new clientapp.
-2. run: ng serve
+2. then install bootstrap with cli: ng add ngx-bootstrap
+3. install font-awesome : npm install font-awesome
+4. run: ng serve
 
 
 
